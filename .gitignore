@@ -1,0 +1,29 @@
+# Rahasia
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data lokal. Folder data/ tetap ada di repo supaya Docker tidak membuatnya sebagai root.
+data/*
+!data/.gitkeep
+mlruns/
+mlartifacts/
+
+# PDF panduan resmi: hak cipta penerbit, tidak boleh di-commit
+*.pdf
+
+# OS dan editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

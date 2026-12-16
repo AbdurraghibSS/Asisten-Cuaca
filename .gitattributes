@@ -1,0 +1,3 @@
+# Samakan akhir baris di Windows, Mac, dan Linux (skrip di container rusak kalau CRLF).
+* text=auto eol=lf
+*.bat text eol=crlf
