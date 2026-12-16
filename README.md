@@ -37,6 +37,11 @@ Grup dependensi lain dipasang saat dibutuhkan, misalnya `pip install -e ".[dev,m
 | `ml` | Pelatihan model dan MLflow |
 | `notebook` | Notebook eksperimen |
 
+## Arsitektur
+
+Bagian-bagian sistem, alur data, dan urutan pengembangannya dijelaskan di
+[docs/arsitektur.md](docs/arsitektur.md). Baca ini dulu sebelum mengerjakan issue pertama.
+
 ## Menjalankan API dengan data contoh
 
 Sebelum database tersambung, API bisa dijalankan dengan data contoh dari `tests/fixtures/`:
