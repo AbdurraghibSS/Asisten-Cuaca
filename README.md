@@ -37,6 +37,11 @@ Grup dependensi lain dipasang saat dibutuhkan, misalnya `pip install -e ".[dev,m
 | `ml` | Pelatihan model dan MLflow |
 | `notebook` | Notebook eksperimen |
 
+## Arsitektur
+
+Bagian-bagian sistem, alur data, dan urutan pengembangannya dijelaskan di
+[docs/arsitektur.md](docs/arsitektur.md). Baca ini dulu sebelum mengerjakan issue pertama.
+
 ## Struktur folder
 
 | Folder | Isi |
