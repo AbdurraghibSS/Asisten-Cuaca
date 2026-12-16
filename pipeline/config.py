@@ -20,6 +20,7 @@ class Settings(BaseSettings):
     mlflow_tracking_uri: str = "http://127.0.0.1:5000"
     gemini_api_key: str | None = None
     api_key: str | None = None
+    api_mock: bool = False
     data_dir: Path = REPO_ROOT / "data"
 
 

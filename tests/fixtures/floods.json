@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-16T07:00:00+07:00",
+  "stale": false,
+  "sources": [
+    {
+      "label": "LAPORAN WARGA",
+      "name": "PetaBencana",
+      "updated_at": "2026-12-16T05:30:00+07:00",
+      "url": "https://petabencana.id"
+    }
+  ],
+  "excluded_count": 3,
+  "reports": [
+    {
+      "id": "contoh-001",
+      "reported_at": "2026-12-15T11:00:00+07:00",
+      "lat": -6.2251,
+      "lon": 106.865,
+      "depth_cm": 40,
+      "region": "Jakarta Timur",
+      "text": "Contoh laporan: air setinggi lutut di jalan depan pasar."
+    },
+    {
+      "id": "contoh-002",
+      "reported_at": "2026-12-15T17:00:00+07:00",
+      "lat": -6.1702,
+      "lon": 106.76,
+      "depth_cm": 25,
+      "region": "Jakarta Barat",
+      "text": "Contoh laporan: genangan di perempatan, motor masih bisa lewat."
+    },
+    {
+      "id": "contoh-003",
+      "reported_at": "2026-12-15T22:00:00+07:00",
+      "lat": -6.284,
+      "lon": 106.91,
+      "depth_cm": null,
+      "region": "Kota Bekasi",
+      "text": null
+    }
+  ]
+}

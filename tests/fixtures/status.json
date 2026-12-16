@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-16T07:00:00+07:00",
+  "stale": false,
+  "sources": [
+    {
+      "label": "RESMI",
+      "name": "BMKG",
+      "updated_at": "2026-12-16T06:00:00+07:00",
+      "url": "https://www.bmkg.go.id"
+    },
+    {
+      "label": "DATA MODEL CUACA",
+      "name": "Open-Meteo",
+      "updated_at": "2026-12-16T06:00:00+07:00",
+      "url": "https://open-meteo.com"
+    },
+    {
+      "label": "LAPORAN WARGA",
+      "name": "PetaBencana",
+      "updated_at": "2026-12-16T05:30:00+07:00",
+      "url": "https://petabencana.id"
+    }
+  ],
+  "sources_status": [
+    {
+      "name": "BMKG prakiraan",
+      "label": "RESMI",
+      "last_success_at": "2026-12-16T06:00:00+07:00",
+      "stale": false
+    },
+    {
+      "name": "BMKG peringatan",
+      "label": "RESMI",
+      "last_success_at": "2026-12-16T06:45:00+07:00",
+      "stale": false
+    },
+    {
+      "name": "Open-Meteo",
+      "label": "DATA MODEL CUACA",
+      "last_success_at": "2026-12-16T06:00:00+07:00",
+      "stale": false
+    },
+    {
+      "name": "GloFAS",
+      "label": "DATA MODEL CUACA",
+      "last_success_at": "2026-12-14T07:00:00+07:00",
+      "stale": true
+    },
+    {
+      "name": "PetaBencana",
+      "label": "LAPORAN WARGA",
+      "last_success_at": "2026-12-16T05:30:00+07:00",
+      "stale": false
+    }
+  ],
+  "jobs": [
+    {
+      "job": "forecasts",
+      "status": "success",
+      "started_at": "2026-12-16T06:00:00+07:00",
+      "finished_at": "2026-12-16T06:01:00+07:00",
+      "rows": 1344,
+      "error": null
+    },
+    {
+      "job": "rivers",
+      "status": "failed",
+      "started_at": "2026-12-16T05:30:00+07:00",
+      "finished_at": "2026-12-16T05:31:00+07:00",
+      "rows": 0,
+      "error": "Contoh: HTTP 429 dari Open-Meteo"
+    },
+    {
+      "job": "predict",
+      "status": "success",
+      "started_at": "2026-12-16T05:45:00+07:00",
+      "finished_at": "2026-12-16T05:46:00+07:00",
+      "rows": 8,
+      "error": null
+    }
+  ],
+  "quarantine_count": 2,
+  "model_version": "contoh-v1"
+}

@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-16T07:00:00+07:00",
+  "stale": false,
+  "sources": [
+    {
+      "label": "PREDIKSI SIAGA NUSA",
+      "name": "Model A SIAGA NUSA",
+      "updated_at": "2026-12-16T05:45:00+07:00",
+      "url": null
+    }
+  ],
+  "items": [
+    {
+      "slug": "jakarta",
+      "name": "Jakarta",
+      "date": "2026-12-17",
+      "probability": 0.72,
+      "level": "Tinggi",
+      "model_version": "contoh-v1"
+    },
+    {
+      "slug": "bogor",
+      "name": "Bogor",
+      "date": "2026-12-17",
+      "probability": 0.81,
+      "level": "Tinggi",
+      "model_version": "contoh-v1"
+    },
+    {
+      "slug": "bandung",
+      "name": "Bandung",
+      "date": "2026-12-17",
+      "probability": 0.64,
+      "level": "Tinggi",
+      "model_version": "contoh-v1"
+    },
+    {
+      "slug": "semarang",
+      "name": "Semarang",
+      "date": "2026-12-17",
+      "probability": 0.45,
+      "level": "Sedang",
+      "model_version": "contoh-v1"
+    },
+    {
+      "slug": "yogyakarta",
+      "name": "Yogyakarta",
+      "date": "2026-12-17",
+      "probability": 0.38,
+      "level": "Sedang",
+      "model_version": "contoh-v1"
+    },
+    {
+      "slug": "surabaya",
+      "name": "Surabaya",
+      "date": "2026-12-17",
+      "probability": 0.52,
+      "level": "Sedang",
+      "model_version": "contoh-v1"
+    },
+    {
+      "slug": "medan",
+      "name": "Medan",
+      "date": "2026-12-17",
+      "probability": 0.4,
+      "level": "Sedang",
+      "model_version": "contoh-v1"
+    },
+    {
+      "slug": "makassar",
+      "name": "Makassar",
+      "date": "2026-12-17",
+      "probability": 0.29,
+      "level": "Rendah",
+      "model_version": "contoh-v1"
+    }
+  ]
+}

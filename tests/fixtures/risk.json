@@ -1,0 +1,326 @@
+{
+  "generated_at": "2026-12-16T07:00:00+07:00",
+  "stale": false,
+  "sources": [
+    {
+      "label": "PREDIKSI SIAGA NUSA",
+      "name": "Indeks risiko SIAGA NUSA",
+      "updated_at": "2026-12-16T05:50:00+07:00",
+      "url": null
+    },
+    {
+      "label": "DATA MODEL CUACA",
+      "name": "Open-Meteo Archive (ERA5)",
+      "updated_at": "2026-12-16T05:30:00+07:00",
+      "url": "https://open-meteo.com"
+    },
+    {
+      "label": "DATA MODEL CUACA",
+      "name": "Open-Meteo",
+      "updated_at": "2026-12-16T06:00:00+07:00",
+      "url": "https://open-meteo.com"
+    },
+    {
+      "label": "DATA MODEL CUACA",
+      "name": "GloFAS lewat Open-Meteo",
+      "updated_at": "2026-12-16T05:30:00+07:00",
+      "url": "https://open-meteo.com"
+    },
+    {
+      "label": "LAPORAN WARGA",
+      "name": "PetaBencana",
+      "updated_at": "2026-12-16T05:30:00+07:00",
+      "url": "https://petabencana.id"
+    }
+  ],
+  "items": [
+    {
+      "slug": "jakarta",
+      "name": "Jakarta",
+      "score": 68,
+      "level": "Sedang",
+      "components": [
+        {
+          "key": "rain_72h",
+          "name": "Hujan 72 jam terakhir",
+          "weight": 0.3,
+          "score": 0.73,
+          "explanation": "Contoh: hujan 3 hari terakhir di atas biasanya untuk bulan ini."
+        },
+        {
+          "key": "forecast_24h",
+          "name": "Prakiraan hujan 24 jam",
+          "weight": 0.25,
+          "score": 0.72,
+          "explanation": "Contoh: prakiraan besok cukup basah."
+        },
+        {
+          "key": "river",
+          "name": "Debit sungai",
+          "weight": 0.25,
+          "score": 0.57,
+          "explanation": "Contoh: debit sungai terdekat sedikit di atas median."
+        },
+        {
+          "key": "flood_history",
+          "name": "Riwayat laporan banjir",
+          "weight": 0.2,
+          "score": 0.6,
+          "explanation": "Contoh: ada laporan banjir warga dalam 7 hari terakhir."
+        }
+      ]
+    },
+    {
+      "slug": "bogor",
+      "name": "Bogor",
+      "score": 74,
+      "level": "Tinggi",
+      "components": [
+        {
+          "key": "rain_72h",
+          "name": "Hujan 72 jam terakhir",
+          "weight": 0.3,
+          "score": 0.79,
+          "explanation": "Contoh: hujan 3 hari terakhir di atas biasanya untuk bulan ini."
+        },
+        {
+          "key": "forecast_24h",
+          "name": "Prakiraan hujan 24 jam",
+          "weight": 0.25,
+          "score": 0.81,
+          "explanation": "Contoh: prakiraan besok cukup basah."
+        },
+        {
+          "key": "river",
+          "name": "Debit sungai",
+          "weight": 0.25,
+          "score": 0.62,
+          "explanation": "Contoh: debit sungai terdekat sedikit di atas median."
+        },
+        {
+          "key": "flood_history",
+          "name": "Riwayat laporan banjir",
+          "weight": 0.2,
+          "score": 0.6,
+          "explanation": "Contoh: ada laporan banjir warga dalam 7 hari terakhir."
+        }
+      ]
+    },
+    {
+      "slug": "bandung",
+      "name": "Bandung",
+      "score": 55,
+      "level": "Sedang",
+      "components": [
+        {
+          "key": "rain_72h",
+          "name": "Hujan 72 jam terakhir",
+          "weight": 0.3,
+          "score": 0.6,
+          "explanation": "Contoh: hujan 3 hari terakhir di atas biasanya untuk bulan ini."
+        },
+        {
+          "key": "forecast_24h",
+          "name": "Prakiraan hujan 24 jam",
+          "weight": 0.25,
+          "score": 0.64,
+          "explanation": "Contoh: prakiraan besok cukup basah."
+        },
+        {
+          "key": "river",
+          "name": "Debit sungai",
+          "weight": 0.25,
+          "score": 0.46,
+          "explanation": "Contoh: debit sungai terdekat sedikit di atas median."
+        },
+        {
+          "key": "flood_history",
+          "name": "Riwayat laporan banjir",
+          "weight": 0.2,
+          "score": 0.1,
+          "explanation": "Contoh: ada laporan banjir warga dalam 7 hari terakhir."
+        }
+      ]
+    },
+    {
+      "slug": "semarang",
+      "name": "Semarang",
+      "score": 41,
+      "level": "Sedang",
+      "components": [
+        {
+          "key": "rain_72h",
+          "name": "Hujan 72 jam terakhir",
+          "weight": 0.3,
+          "score": 0.46,
+          "explanation": "Contoh: hujan 3 hari terakhir di atas biasanya untuk bulan ini."
+        },
+        {
+          "key": "forecast_24h",
+          "name": "Prakiraan hujan 24 jam",
+          "weight": 0.25,
+          "score": 0.45,
+          "explanation": "Contoh: prakiraan besok cukup basah."
+        },
+        {
+          "key": "river",
+          "name": "Debit sungai",
+          "weight": 0.25,
+          "score": 0.34,
+          "explanation": "Contoh: debit sungai terdekat sedikit di atas median."
+        },
+        {
+          "key": "flood_history",
+          "name": "Riwayat laporan banjir",
+          "weight": 0.2,
+          "score": 0.1,
+          "explanation": "Contoh: ada laporan banjir warga dalam 7 hari terakhir."
+        }
+      ]
+    },
+    {
+      "slug": "yogyakarta",
+      "name": "Yogyakarta",
+      "score": 33,
+      "level": "Rendah",
+      "components": [
+        {
+          "key": "rain_72h",
+          "name": "Hujan 72 jam terakhir",
+          "weight": 0.3,
+          "score": 0.38,
+          "explanation": "Contoh: hujan 3 hari terakhir di atas biasanya untuk bulan ini."
+        },
+        {
+          "key": "forecast_24h",
+          "name": "Prakiraan hujan 24 jam",
+          "weight": 0.25,
+          "score": 0.38,
+          "explanation": "Contoh: prakiraan besok cukup basah."
+        },
+        {
+          "key": "river",
+          "name": "Debit sungai",
+          "weight": 0.25,
+          "score": 0.28,
+          "explanation": "Contoh: debit sungai terdekat sedikit di atas median."
+        },
+        {
+          "key": "flood_history",
+          "name": "Riwayat laporan banjir",
+          "weight": 0.2,
+          "score": 0.1,
+          "explanation": "Contoh: ada laporan banjir warga dalam 7 hari terakhir."
+        }
+      ]
+    },
+    {
+      "slug": "surabaya",
+      "name": "Surabaya",
+      "score": 47,
+      "level": "Sedang",
+      "components": [
+        {
+          "key": "rain_72h",
+          "name": "Hujan 72 jam terakhir",
+          "weight": 0.3,
+          "score": 0.52,
+          "explanation": "Contoh: hujan 3 hari terakhir di atas biasanya untuk bulan ini."
+        },
+        {
+          "key": "forecast_24h",
+          "name": "Prakiraan hujan 24 jam",
+          "weight": 0.25,
+          "score": 0.52,
+          "explanation": "Contoh: prakiraan besok cukup basah."
+        },
+        {
+          "key": "river",
+          "name": "Debit sungai",
+          "weight": 0.25,
+          "score": 0.39,
+          "explanation": "Contoh: debit sungai terdekat sedikit di atas median."
+        },
+        {
+          "key": "flood_history",
+          "name": "Riwayat laporan banjir",
+          "weight": 0.2,
+          "score": 0.1,
+          "explanation": "Contoh: ada laporan banjir warga dalam 7 hari terakhir."
+        }
+      ]
+    },
+    {
+      "slug": "medan",
+      "name": "Medan",
+      "score": 52,
+      "level": "Sedang",
+      "components": [
+        {
+          "key": "rain_72h",
+          "name": "Hujan 72 jam terakhir",
+          "weight": 0.3,
+          "score": 0.57,
+          "explanation": "Contoh: hujan 3 hari terakhir di atas biasanya untuk bulan ini."
+        },
+        {
+          "key": "forecast_24h",
+          "name": "Prakiraan hujan 24 jam",
+          "weight": 0.25,
+          "score": 0.4,
+          "explanation": "Contoh: prakiraan besok cukup basah."
+        },
+        {
+          "key": "river",
+          "name": "Debit sungai",
+          "weight": 0.25,
+          "score": null,
+          "explanation": "Data debit sungai belum tersedia, bobot dibagi ke komponen lain."
+        },
+        {
+          "key": "flood_history",
+          "name": "Riwayat laporan banjir",
+          "weight": 0.2,
+          "score": 0.1,
+          "explanation": "Contoh: ada laporan banjir warga dalam 7 hari terakhir."
+        }
+      ]
+    },
+    {
+      "slug": "makassar",
+      "name": "Makassar",
+      "score": 30,
+      "level": "Rendah",
+      "components": [
+        {
+          "key": "rain_72h",
+          "name": "Hujan 72 jam terakhir",
+          "weight": 0.3,
+          "score": 0.35,
+          "explanation": "Contoh: hujan 3 hari terakhir di atas biasanya untuk bulan ini."
+        },
+        {
+          "key": "forecast_24h",
+          "name": "Prakiraan hujan 24 jam",
+          "weight": 0.25,
+          "score": 0.29,
+          "explanation": "Contoh: prakiraan besok cukup basah."
+        },
+        {
+          "key": "river",
+          "name": "Debit sungai",
+          "weight": 0.25,
+          "score": 0.25,
+          "explanation": "Contoh: debit sungai terdekat sedikit di atas median."
+        },
+        {
+          "key": "flood_history",
+          "name": "Riwayat laporan banjir",
+          "weight": 0.2,
+          "score": 0.1,
+          "explanation": "Contoh: ada laporan banjir warga dalam 7 hari terakhir."
+        }
+      ]
+    }
+  ]
+}

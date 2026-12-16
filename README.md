@@ -42,6 +42,19 @@ Grup dependensi lain dipasang saat dibutuhkan, misalnya `pip install -e ".[dev,m
 Bagian-bagian sistem, alur data, dan urutan pengembangannya dijelaskan di
 [docs/arsitektur.md](docs/arsitektur.md). Baca ini dulu sebelum mengerjakan issue pertama.
 
+## Menjalankan API dengan data contoh
+
+Sebelum database tersambung, API bisa dijalankan dengan data contoh dari `tests/fixtures/`:
+
+```bash
+API_MOCK=true uvicorn api.main:app --reload
+```
+
+Di Windows, isi `API_MOCK=true` di file `.env`, lalu jalankan `uvicorn api.main:app --reload`.
+
+Buka http://127.0.0.1:8000/docs untuk mencoba semua endpoint. Bentuk respons ada di `api/schemas.py`. Tanpa
+`API_MOCK=true`, endpoint data membalas 503 sampai terhubung ke database.
+
 ## Struktur folder
 
 | Folder | Isi |

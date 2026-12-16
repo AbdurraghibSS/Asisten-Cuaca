@@ -1,0 +1,97 @@
+{
+  "generated_at": "2026-12-16T07:00:00+07:00",
+  "stale": false,
+  "sources": [
+    {
+      "label": "DATA MODEL CUACA",
+      "name": "GloFAS lewat Open-Meteo",
+      "updated_at": "2026-12-16T05:30:00+07:00",
+      "url": "https://open-meteo.com"
+    }
+  ],
+  "city": {
+    "slug": "jakarta",
+    "name": "Jakarta",
+    "timezone": "Asia/Jakarta",
+    "lat": -6.2088,
+    "lon": 106.8456
+  },
+  "point": {
+    "name": "Contoh titik Sungai Ciliwung",
+    "lat": -6.235,
+    "lon": 106.865,
+    "confidence": "sedang"
+  },
+  "days": [
+    {
+      "date": "2026-12-10",
+      "discharge_m3s": 42.1,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-12-11",
+      "discharge_m3s": 45.3,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-12-12",
+      "discharge_m3s": 60.8,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-12-13",
+      "discharge_m3s": 88.2,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-12-14",
+      "discharge_m3s": 71.5,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-12-15",
+      "discharge_m3s": 55.0,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-12-16",
+      "discharge_m3s": 49.7,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-12-17",
+      "discharge_m3s": 58.3,
+      "is_forecast": true
+    },
+    {
+      "date": "2026-12-18",
+      "discharge_m3s": 74.9,
+      "is_forecast": true
+    },
+    {
+      "date": "2026-12-19",
+      "discharge_m3s": 80.2,
+      "is_forecast": true
+    },
+    {
+      "date": "2026-12-20",
+      "discharge_m3s": 66.1,
+      "is_forecast": true
+    },
+    {
+      "date": "2026-12-21",
+      "discharge_m3s": 52.4,
+      "is_forecast": true
+    },
+    {
+      "date": "2026-12-22",
+      "discharge_m3s": 47.0,
+      "is_forecast": true
+    },
+    {
+      "date": "2026-12-23",
+      "discharge_m3s": 44.8,
+      "is_forecast": true
+    }
+  ]
+}

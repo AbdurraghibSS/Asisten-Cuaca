@@ -1,0 +1,70 @@
+{
+  "generated_at": "2026-12-16T07:00:00+07:00",
+  "stale": false,
+  "sources": [
+    {
+      "label": "DATA MODEL CUACA",
+      "name": "Open-Meteo",
+      "updated_at": "2026-12-16T06:00:00+07:00",
+      "url": "https://open-meteo.com"
+    }
+  ],
+  "cities": [
+    {
+      "slug": "jakarta",
+      "name": "Jakarta",
+      "timezone": "Asia/Jakarta",
+      "lat": -6.2088,
+      "lon": 106.8456
+    },
+    {
+      "slug": "bogor",
+      "name": "Bogor",
+      "timezone": "Asia/Jakarta",
+      "lat": -6.5971,
+      "lon": 106.806
+    },
+    {
+      "slug": "bandung",
+      "name": "Bandung",
+      "timezone": "Asia/Jakarta",
+      "lat": -6.9175,
+      "lon": 107.6191
+    },
+    {
+      "slug": "semarang",
+      "name": "Semarang",
+      "timezone": "Asia/Jakarta",
+      "lat": -6.9667,
+      "lon": 110.4167
+    },
+    {
+      "slug": "yogyakarta",
+      "name": "Yogyakarta",
+      "timezone": "Asia/Jakarta",
+      "lat": -7.7956,
+      "lon": 110.3695
+    },
+    {
+      "slug": "surabaya",
+      "name": "Surabaya",
+      "timezone": "Asia/Jakarta",
+      "lat": -7.2575,
+      "lon": 112.7521
+    },
+    {
+      "slug": "medan",
+      "name": "Medan",
+      "timezone": "Asia/Jakarta",
+      "lat": 3.5952,
+      "lon": 98.6722
+    },
+    {
+      "slug": "makassar",
+      "name": "Makassar",
+      "timezone": "Asia/Makassar",
+      "lat": -5.1477,
+      "lon": 119.4327
+    }
+  ]
+}
