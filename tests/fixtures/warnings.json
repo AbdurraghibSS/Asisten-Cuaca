@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-16T07:00:00+07:00",
+  "stale": false,
+  "sources": [
+    {
+      "label": "RESMI",
+      "name": "BMKG",
+      "updated_at": "2026-12-16T06:00:00+07:00",
+      "url": "https://www.bmkg.go.id"
+    }
+  ],
+  "warnings": [
+    {
+      "id": "contoh-cap-001",
+      "event": "Hujan Lebat disertai Petir",
+      "headline": "Contoh: peringatan dini cuaca wilayah Jawa Barat",
+      "severity": "Moderate",
+      "effective": "2026-12-16T13:00:00+07:00",
+      "expires": "2026-12-16T16:00:00+07:00",
+      "areas": [
+        "Kota Bogor",
+        "Kabupaten Bogor"
+      ],
+      "cities": [
+        "bogor",
+        "jakarta"
+      ],
+      "infographic_url": null,
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.7,
+              -6.7
+            ],
+            [
+              106.95,
+              -6.7
+            ],
+            [
+              106.95,
+              -6.45
+            ],
+            [
+              106.7,
+              -6.45
+            ],
+            [
+              106.7,
+              -6.7
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

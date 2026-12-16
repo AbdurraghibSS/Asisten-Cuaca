@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-16T07:00:00+07:00",
+  "stale": false,
+  "sources": [
+    {
+      "label": "PREDIKSI SIAGA NUSA",
+      "name": "Model A SIAGA NUSA",
+      "updated_at": "2026-12-16T05:45:00+07:00",
+      "url": null
+    },
+    {
+      "label": "RESMI",
+      "name": "BMKG",
+      "updated_at": "2026-12-16T06:00:00+07:00",
+      "url": "https://www.bmkg.go.id"
+    }
+  ],
+  "answer": "Contoh jawaban: besok Jakarta berpeluang hujan lebat (sekitar 7 dari 10). Simpan dokumen penting di tempat tinggi dan pantau peringatan BMKG. Ini bukan peringatan resmi.",
+  "steps": [
+    {
+      "tool": "get_rain_chance_tomorrow",
+      "arguments": {
+        "city": "jakarta"
+      },
+      "duration_ms": 120
+    },
+    {
+      "tool": "get_official_warnings",
+      "arguments": {
+        "city": "jakarta"
+      },
+      "duration_ms": 95
+    }
+  ],
+  "mode": "normal"
+}
