@@ -1,4 +1,4 @@
-# Rahasia
+# Rahasia · secrets
 .env
 .env.*
 !.env.example
@@ -13,17 +13,29 @@ venv/
 .ruff_cache/
 .ipynb_checkpoints/
 
-# Data lokal. Folder data/ tetap ada di repo supaya Docker tidak membuatnya sebagai root.
+# Data & artefak lokal · local data & artifacts
+# Folder data/ sendiri di-commit (kosong, .gitkeep) supaya bind mount Docker tidak membuatnya sebagai root.
 data/*
 !data/.gitkeep
+snapshots/
 mlruns/
 mlartifacts/
+
+# Sumber RAG (PDF BNPB/BPBD): taruh lokal di docs/, tidak di-commit
+docs/*.pdf
+*.parquet
+*.joblib
+
+# Node / Next.js
+node_modules/
+.next/
 
 # PDF panduan resmi: hak cipta penerbit, tidak boleh di-commit
 *.pdf
 
-# OS dan editor
+# OS / editor
 .DS_Store
 Thumbs.db
-.idea/
 .vscode/
+.idea/
+.neon
